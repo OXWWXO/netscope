@@ -1,0 +1,90 @@
+{
+  "format": 1,
+  "demo": true,
+  "scheme": "https",
+  "port": 443,
+  "samples": [
+    {
+      "phases": {
+        "dns": {
+          "state": "ok",
+          "ms": 2.1
+        },
+        "tcp": {
+          "state": "ok",
+          "ms": 17.4
+        },
+        "tls": {
+          "state": "ok",
+          "ms": 35.2
+        },
+        "http": {
+          "state": "ok",
+          "ms": 42.8
+        }
+      },
+      "status": 200
+    },
+    {
+      "phases": {
+        "dns": {
+          "state": "ok",
+          "ms": 0.4
+        },
+        "tcp": {
+          "state": "ok",
+          "ms": 18.6
+        },
+        "tls": {
+          "state": "ok",
+          "ms": 34.1
+        },
+        "http": {
+          "state": "ok",
+          "ms": 51.7
+        }
+      },
+      "status": 503
+    },
+    {
+      "phases": {
+        "dns": {
+          "state": "ok",
+          "ms": 0.5
+        },
+        "tcp": {
+          "state": "fail",
+          "reason": "timeout",
+          "ms": 3000
+        },
+        "tls": {
+          "state": "skip"
+        },
+        "http": {
+          "state": "skip"
+        }
+      }
+    },
+    {
+      "phases": {
+        "dns": {
+          "state": "ok",
+          "ms": 0.6
+        },
+        "tcp": {
+          "state": "ok",
+          "ms": 17.1
+        },
+        "tls": {
+          "state": "ok",
+          "ms": 33.7
+        },
+        "http": {
+          "state": "ok",
+          "ms": 38.4
+        }
+      },
+      "status": 200
+    }
+  ]
+}
