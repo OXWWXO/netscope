@@ -1,8 +1,11 @@
 # NetScope · 一次连接，分段来看
 
+[![Offline diagnostics tests](https://github.com/OXWWXO/netscope/actions/workflows/test.yml/badge.svg)](https://github.com/OXWWXO/netscope/actions/workflows/test.yml)
+[![Online demo](https://img.shields.io/badge/在线示例报告-demo.html-0F766E)](https://oxwwxo.github.io/netscope/)
+
 **“能连上，但打开慢”到底慢在哪？** NetScope 把同一次 HTTP(S) 访问拆成地址解析、TCP 连接、TLS 握手和 HTTP 状态行四段，逐次显示耗时与最早失败的阶段。只测你指定的一个目标，不扫网段或端口，不做抓包，不上传任何结果。
 
-**零安装看效果：** 解压后双击 [examples/demo.html](examples/demo.html)。这个文件可以断网打开；其中 4 次观测是合成数据，不是实测。第 2 次返回 503，说明收到了 HTTP 响应但服务不可用；第 3 次停在 TCP，后续阶段显示「未执行」。因此未取得状态行的比例是 1/4，而非 2/4。
+**零安装看效果：** 直接在线预览 [示例报告](https://oxwwxo.github.io/netscope/)，或解压后双击 [examples/demo.html](examples/demo.html)。这个文件可以断网打开；其中 4 次观测是合成数据，不是实测。第 2 次返回 503，说明收到了 HTTP 响应但服务不可用；第 3 次停在 TCP，后续阶段显示「未执行」。因此未取得状态行的比例是 1/4，而非 2/4。
 
 ## Windows 快速开始
 

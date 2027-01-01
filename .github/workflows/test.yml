@@ -1,5 +1,7 @@
 name: Offline diagnostics tests
 on: [push, pull_request]
+permissions:
+  contents: read
 jobs:
   test:
     strategy:

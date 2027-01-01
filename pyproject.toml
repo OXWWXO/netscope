@@ -1,0 +1,12 @@
+[project]
+name = "netscope"
+version = "0.1.0"
+description = "Windows 友好的网络诊断工具：分阶段测量 DNS、TCP、TLS 和 HTTP，生成离线报告。"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Homepage = "https://oxwwxo.github.io/netscope/"
+Repository = "https://github.com/OXWWXO/netscope"
