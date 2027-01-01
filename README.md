@@ -1,4 +1,4 @@
-# NetScope · 一次连接，分段来看
+<h1 align="center"><a href="https://oxwwxo.github.io/netscope/"><img src="docs/cover.svg" width="100%" alt="NetScope · 一次连接，分段来看"></a></h1>
 
 [![Offline diagnostics tests](https://github.com/OXWWXO/netscope/actions/workflows/test.yml/badge.svg)](https://github.com/OXWWXO/netscope/actions/workflows/test.yml)
 [![Online demo](https://img.shields.io/badge/在线示例报告-demo.html-0F766E)](https://oxwwxo.github.io/netscope/)
